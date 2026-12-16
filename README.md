@@ -2,9 +2,9 @@
 
 ## About Me
 
-Penultimate year Integrated Master's Physics student at Heriot-Watt University, specialising in **Quantum Technologies** and **Free-Space Optical Communications**. I enjoy projects that sit at the intersection of fundamental physics, computational modelling, and real hardware — where equations meet oscilloscopes.
+Final-year Integrated Master's Physics student at Heriot-Watt University (graduating 2027), specialising in **Quantum Technologies** and **Free-Space Optical Communications**. I enjoy projects that sit at the intersection of fundamental physics, computational modelling, and real hardware — where equations meet oscilloscopes.
 
-Currently completing my 4th year research project: building and characterising a low-cost FSO terminal for quantum key distribution, using a modified open-source KORUZA communicator, libRadtran atmospheric modelling, and Qiskit quantum circuit simulation.
+Currently working on my 5th year MPhys project with Dr Ross Donaldson: a modulator-free, optically injection-locked 852 nm transmitter for quantum key distribution ([5th-year-project--OIL](https://github.com/Toddb2/5th-year-project--OIL)). My 4th year project built and characterised a low-cost FSO terminal for QKD, using a modified open-source KORUZA communicator, libRadtran atmospheric modelling, and Qiskit quantum circuit simulation.
 
 ---
 
@@ -59,6 +59,7 @@ Four self-directed computational projects, each reproducing published results be
 
 | Repo | Description |
 | :--- | :--- |
+| [5th-year-project--OIL](https://github.com/Toddb2/5th-year-project--OIL) | 5th year MPhys project (in progress) — optically injection-locked 852 nm QKD transmitter |
 | [4th-year-project---KORUZA-FSO-QKD](https://github.com/Toddb2/4th-year-project---KORUZA-FSO-QKD) | Full 4th year project — dissertation, QKD simulations, atmospheric modelling |
 | [koruza-pi](https://github.com/Toddb2/koruza-pi) | Raspberry Pi control code for the KORUZA FSO terminal |
 | [Libradtran-HW](https://github.com/Toddb2/Libradtran-HW) | libRadtran atmospheric radiative transfer scripts |
@@ -72,8 +73,8 @@ Four self-directed computational projects, each reproducing published results be
 
 ## 📈 Looking Ahead
 
-Interested in roles and research at the intersection of quantum communications, photonics, and systems engineering. Planning to continue expanding into embedded systems, adaptive optics, and satellite QKD following graduation.
+Looking for PhD research in quantum technologies from 2027, at the intersection of quantum communications, quantum light sources, and photonics. Particularly interested in engineered photon-pair sources and satellite and non-terrestrial QKD.
 
 ---
 
-*Heriot-Watt University · Edinburgh · MPhys Physics (Year 4 of 5)*
+*Heriot-Watt University · Edinburgh · MPhys Physics (Year 5 of 5)*
